@@ -314,9 +314,21 @@
           "title": "Edital nº 9 – Retificação do subitem 4.4 do Edital nº 7",
           "url": "https://cdn.cebraspe.org.br/concursos/CBM_MA_26/arquivos/CE2A39CD1696B36FC0DAA2B5714167946BEC47C364F1861DFCC9146A48C4269B.pdf",
           "date": "2026-12-04T15:43:00"
+        },
+        "a2b52ca1cc0b537cde7cf40593c61387dfbcdb6e2a44f03f2667b2bdb60ed2c6": {
+          "section": "aplicativos",
+          "title": "Consulta individual ao local e ao horário de realização do procedimento de heteroidentificação complementar à autodeclaração dos candidatos negros",
+          "url": "https://security.cebraspe.org.br/CBM_MA_26/Localhorario/Heteroidentificacao_3DE05029-5899-4397/",
+          "date": "2026-12-07T10:00:00"
+        },
+        "d938ac5f9d572b233231b48c4b005bd45b4ae51e9f85453bd91dab29a4454ba3": {
+          "section": "aplicativos",
+          "title": "Link de consulta aos locais e horários da avaliação biopsicossocial",
+          "url": "https://security.cebraspe.org.br/CBM_MA_26/Localhorario/Biopsicossocial_C53483FA-0AF5-49F2/",
+          "date": "2026-12-07T10:00:00"
         }
       },
-      "last_success_utc": "2026-12-07T02:53:17.648997+00:00"
+      "last_success_utc": "2026-12-07T13:16:05.130094+00:00"
     },
     "PC_MA_26_INVESTIGADOR": {
       "seen": {
@@ -435,7 +447,7 @@
           "date": "2026-11-27T10:00:00"
         }
       },
-      "last_success_utc": "2026-12-07T02:53:18.869257+00:00"
+      "last_success_utc": "2026-12-07T13:16:06.127259+00:00"
     },
     "PM_MA_26": {
       "seen": {
@@ -782,7 +794,7 @@
           "date": "2026-12-01T10:00:00"
         }
       },
-      "last_success_utc": "2026-12-07T02:53:20.139795+00:00"
+      "last_success_utc": "2026-12-07T13:16:07.316530+00:00"
     },
     "SEAP_MA_26_INSPETOR_MONITOR": {
       "seen": {
@@ -907,7 +919,7 @@
           "date": "2026-11-27T10:00:00"
         }
       },
-      "last_success_utc": "2026-12-07T02:53:20.860364+00:00"
+      "last_success_utc": "2026-12-07T13:16:08.296793+00:00"
     }
   }
 }
