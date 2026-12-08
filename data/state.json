@@ -328,7 +328,7 @@
           "date": "2026-12-07T10:00:00"
         }
       },
-      "last_success_utc": "2026-12-07T13:16:05.130094+00:00"
+      "last_success_utc": "2026-12-08T02:59:55.889865+00:00"
     },
     "PC_MA_26_INVESTIGADOR": {
       "seen": {
@@ -447,7 +447,7 @@
           "date": "2026-11-27T10:00:00"
         }
       },
-      "last_success_utc": "2026-12-07T13:16:06.127259+00:00"
+      "last_success_utc": "2026-12-08T02:59:57.120595+00:00"
     },
     "PM_MA_26": {
       "seen": {
@@ -794,7 +794,7 @@
           "date": "2026-12-01T10:00:00"
         }
       },
-      "last_success_utc": "2026-12-07T13:16:07.316530+00:00"
+      "last_success_utc": "2026-12-08T02:59:58.217715+00:00"
     },
     "SEAP_MA_26_INSPETOR_MONITOR": {
       "seen": {
@@ -917,9 +917,15 @@
           "title": "Edital nº 3 - Locais de aplicação das provas objetivas e da prova discursiva",
           "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/7472E3EEB0D2DEAA7C51B668050D4B77EA458AD64B897D2D640AD1F8EE498E29.pdf",
           "date": "2026-11-27T10:00:00"
+        },
+        "98ee2bc22f550b453f799d6b151333b235a3bb7661bee5b8e3675b2a70e731cc": {
+          "section": "aplicativos",
+          "title": "Link de consulta individual dos locais da prova objetiva e discursiva",
+          "url": "https://security.cebraspe.org.br/SEAP_MA_26_INSPETOR_MONITOR/Localhorario/ObjetivaDiscursiva_C6B83D81-1334-41D7-9FCA",
+          "date": "2026-12-07T10:00:00"
         }
       },
-      "last_success_utc": "2026-12-07T13:16:08.296793+00:00"
+      "last_success_utc": "2026-12-08T03:00:01.397359+00:00"
     }
   }
 }
