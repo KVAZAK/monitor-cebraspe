@@ -328,7 +328,7 @@
           "date": "2026-12-07T10:00:00"
         }
       },
-      "last_success_utc": "2026-12-08T14:20:29.492069+00:00"
+      "last_success_utc": "2026-12-09T00:58:19.173639+00:00"
     },
     "PC_MA_26_INVESTIGADOR": {
       "seen": {
@@ -445,9 +445,27 @@
           "title": "Consulta individual aos locais da prova objetiva e discursiva",
           "url": "https://security.cebraspe.org.br/PC_MA_26_INVESTIGADOR/Localhorario/ObjetivaDiscursiva_A0EBA686-783F-4E7A/",
           "date": "2026-11-27T10:00:00"
+        },
+        "33d874886a8f6075a2def2d0483b114247ec6d625d2868f20ee358ffcb5d81a7": {
+          "section": "arquivosGabarito",
+          "title": "PROVA DISCURSIVA",
+          "url": "https://cdn.cebraspe.org.br/concursos/PC_MA_26_INVESTIGADOR/arquivos/7E271625AF812ED202F47B1DA7CFC99E3BD368E59153C961CC5C42CABB6F7098.pdf",
+          "date": "2026-12-08T19:00:00"
+        },
+        "8ca718bfcebd23197362457af0b00366972c09f5a61f75cbb842cd24fc52e75b": {
+          "section": "arquivosGabarito",
+          "title": "PADRÃO PRELIMINAR DE RESPOSTA – PROVA DISCURSIVA",
+          "url": "https://cdn.cebraspe.org.br/concursos/PC_MA_26_INVESTIGADOR/arquivos/7A0A4D02B9F1116BBCC780889B68A9AB3AD36C21D775ABAC9449265EFB4A4912.pdf",
+          "date": "2026-12-08T19:00:00"
+        },
+        "eac7c792d229283b2a6818d370b3a1c74f1da6fa1ec4d338662c5b4be6d5d4ec": {
+          "section": "aplicativos",
+          "title": "Consulta individual aos gabaritos oficiais preliminares das provas objetivas e ao caderno de provas",
+          "url": "https://security.cebraspe.org.br/PC_MA_26_INVESTIGADOR/Recursos/Objetiva/GabaritoPreliminar_78033F63-46F2-465A-8057",
+          "date": "2026-12-08T19:00:00"
         }
       },
-      "last_success_utc": "2026-12-08T14:20:30.570913+00:00"
+      "last_success_utc": "2026-12-09T00:58:25.465780+00:00"
     },
     "PM_MA_26": {
       "seen": {
@@ -794,7 +812,7 @@
           "date": "2026-12-01T10:00:00"
         }
       },
-      "last_success_utc": "2026-12-08T14:20:31.471648+00:00"
+      "last_success_utc": "2026-12-09T00:58:26.389036+00:00"
     },
     "SEAP_MA_26_INSPETOR_MONITOR": {
       "seen": {
@@ -923,9 +941,15 @@
           "title": "Link de consulta individual dos locais da prova objetiva e discursiva",
           "url": "https://security.cebraspe.org.br/SEAP_MA_26_INSPETOR_MONITOR/Localhorario/ObjetivaDiscursiva_C6B83D81-1334-41D7-9FCA",
           "date": "2026-12-07T10:00:00"
+        },
+        "4b5f78e88308ad5fae2fa33a8ef87716ef9780bf49e083f462f73d01de309fc5": {
+          "section": "arquivosEdital",
+          "title": "Quantitativo de inscritos por sistema de concorrência",
+          "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/17DE3B4848D75DD1619C189D76061240957101F24E999D1FE89A16DA11AAF226.pdf",
+          "date": "2026-12-08T14:15:00"
         }
       },
-      "last_success_utc": "2026-12-08T14:20:32.274335+00:00"
+      "last_success_utc": "2026-12-09T00:58:28.831291+00:00"
     }
   }
 }
