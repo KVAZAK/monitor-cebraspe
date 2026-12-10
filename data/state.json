@@ -328,7 +328,7 @@
           "date": "2026-12-07T10:00:00"
         }
       },
-      "last_success_utc": "2026-12-09T12:44:22.750900+00:00"
+      "last_success_utc": "2026-12-10T03:41:44.626755+00:00"
     },
     "PC_MA_26_INVESTIGADOR": {
       "seen": {
@@ -463,9 +463,27 @@
           "title": "Consulta individual aos gabaritos oficiais preliminares da prova objetiva e ao caderno de prova",
           "url": "https://security.cebraspe.org.br/PC_MA_26_INVESTIGADOR/Recursos/Objetiva/GabaritoPreliminar_78033F63-46F2-465A-8057",
           "date": "2026-12-08T19:00:00"
+        },
+        "4f2765e137d2b6771e0a2b76f9eb1f77d5eed4b4bbb51c98d8e955223d152ddc": {
+          "section": "aplicativos",
+          "title": "Recursos contra o padrão preliminar de respostas da prova discursiva",
+          "url": "https://security.cebraspe.org.br/PC_MA_26_INVESTIGADOR/Recursos/PadraoResposta/Discursiva/Recurso_68AB3262-6446-492D/",
+          "date": "2026-12-09T10:00:00"
+        },
+        "6baa4906a722f68876331dcd354a5e6deb4586643846eb330b88bef6624b925f": {
+          "section": "aplicativos",
+          "title": "Manifestações a favor dos gabaritos oficiais preliminares das provas objetivas",
+          "url": "https://security.cebraspe.org.br/PC_MA_26_INVESTIGADOR/Recursos/Objetiva/RecursoManutencaoGabarito_0364783B-527C-4CE5-9CB4",
+          "date": "2026-12-09T10:00:00"
+        },
+        "8dee430b57f75c6659b72e6fdbf043ab93f238dade5091a916c5397fe751ca5c": {
+          "section": "aplicativos",
+          "title": "Recursos contra os gabaritos oficiais preliminares da prova objetiva",
+          "url": "https://security.cebraspe.org.br/PC_MA_26_INVESTIGADOR/Recursos/Objetiva/Recurso_A2BF5DBA-58D9-4A01-8AA6",
+          "date": "2026-12-09T10:00:00"
         }
       },
-      "last_success_utc": "2026-12-09T12:44:26.167929+00:00"
+      "last_success_utc": "2026-12-10T03:41:50.769805+00:00"
     },
     "PM_MA_26": {
       "seen": {
@@ -812,7 +830,7 @@
           "date": "2026-12-01T10:00:00"
         }
       },
-      "last_success_utc": "2026-12-09T12:44:27.317262+00:00"
+      "last_success_utc": "2026-12-10T03:41:51.543978+00:00"
     },
     "SEAP_MA_26_INSPETOR_MONITOR": {
       "seen": {
@@ -949,7 +967,7 @@
           "date": "2026-12-08T14:15:00"
         }
       },
-      "last_success_utc": "2026-12-09T12:44:28.328057+00:00"
+      "last_success_utc": "2026-12-10T03:41:52.412078+00:00"
     }
   }
 }
