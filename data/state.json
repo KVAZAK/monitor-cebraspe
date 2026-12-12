@@ -328,7 +328,7 @@
           "date": "2026-12-07T10:00:00"
         }
       },
-      "last_success_utc": "2026-12-11T09:42:30.714974+00:00"
+      "last_success_utc": "2026-12-12T02:51:14.744484+00:00"
     },
     "PC_MA_26_INVESTIGADOR": {
       "seen": {
@@ -481,9 +481,45 @@
           "title": "Recursos contra os gabaritos oficiais preliminares da prova objetiva",
           "url": "https://security.cebraspe.org.br/PC_MA_26_INVESTIGADOR/Recursos/Objetiva/Recurso_A2BF5DBA-58D9-4A01-8AA6",
           "date": "2026-12-09T10:00:00"
+        },
+        "0e9ff1094b19a1bb261c3c4b2166741ff3b5c49d7430a675e6b6f61121240bbe": {
+          "section": "arquivosGabarito",
+          "title": "CAPA DA PROVA OBJETIVA",
+          "url": "https://cdn.cebraspe.org.br/concursos/PC_MA_26_INVESTIGADOR/arquivos/F3E3F015C8B68D6974550024280CC776DA475DBE69A07767D4E2BFEC542D62DF.pdf",
+          "date": "2026-12-11T19:00:00"
+        },
+        "731ceacb9756603472b10802f2698a6ce53804d9a8e465e9895284d98ba4c08e": {
+          "section": "arquivosGabarito",
+          "title": "CAPA DA PROVA DISCURSIVA",
+          "url": "https://cdn.cebraspe.org.br/concursos/PC_MA_26_INVESTIGADOR/arquivos/05B4FF6EBF82533DF773B9939C1C708A939555C9DE4148035ECFAD394C20E449.pdf",
+          "date": "2026-12-11T19:00:00"
+        },
+        "c316bca78919eb36fbbf47408dfde1b2b2afd37652fa2fbbc94ddb5b7207a87e": {
+          "section": "arquivosGabarito",
+          "title": "PROVA OBJETIVA - GRUPO I - CONHECIMENTOS GERAIS",
+          "url": "https://cdn.cebraspe.org.br/concursos/PC_MA_26_INVESTIGADOR/arquivos/B1027A398201AAD450FE4815DFE2C82CABB3301DFBA4AE3C7F5F384750920650.pdf",
+          "date": "2026-12-11T19:00:00"
+        },
+        "3d00d144b455409b8f73dc9bedf526c5d6dafa28f2ace665f934cf7e097a9d1e": {
+          "section": "arquivosGabarito",
+          "title": "PROVA OBJETIVA - GRUPO II - CONHECIMENTOS ESPECÍFICOS",
+          "url": "https://cdn.cebraspe.org.br/concursos/PC_MA_26_INVESTIGADOR/arquivos/B5B9F4CEAC39D60644B73E376A56A7EA554D6F9510EBB2696074EA61E641958F.pdf",
+          "date": "2026-12-11T19:00:00"
+        },
+        "b6f8f4cb1b6ba6b7d3295319eb9504c67755e7600db0d0e179606488faedb3c7": {
+          "section": "arquivosGabarito",
+          "title": "GABARITO PRELIMINAR - GRUPO I - CONHECIMENTOS GERAIS",
+          "url": "https://cdn.cebraspe.org.br/concursos/PC_MA_26_INVESTIGADOR/arquivos/B0100234349B7B8A732A12F6AB19F96E829CF2B688BA52C0D4CA83136D613934.pdf",
+          "date": "2026-12-11T19:00:00"
+        },
+        "08db852f23a0ef0fa963ea0eb3eeca7fb4e4edfd9f73d39bd1db412ecf18f252": {
+          "section": "arquivosGabarito",
+          "title": "GABARITO PRELIMINAR - GRUPO II - CONHECIMENTOS ESPECÍFICOS",
+          "url": "https://cdn.cebraspe.org.br/concursos/PC_MA_26_INVESTIGADOR/arquivos/F4E2513C8F776541E1E3154F71E4975B34F25F6E4A808A6B24A15FBE73629C08.pdf",
+          "date": "2026-12-11T19:00:00"
         }
       },
-      "last_success_utc": "2026-12-11T09:42:31.506872+00:00"
+      "last_success_utc": "2026-12-12T02:51:26.290217+00:00"
     },
     "PM_MA_26": {
       "seen": {
@@ -830,7 +866,7 @@
           "date": "2026-12-01T10:00:00"
         }
       },
-      "last_success_utc": "2026-12-11T09:42:32.712958+00:00"
+      "last_success_utc": "2026-12-12T02:51:27.558758+00:00"
     },
     "SEAP_MA_26_INSPETOR_MONITOR": {
       "seen": {
@@ -967,7 +1003,7 @@
           "date": "2026-12-08T14:15:00"
         }
       },
-      "last_success_utc": "2026-12-11T09:42:33.497442+00:00"
+      "last_success_utc": "2026-12-12T02:51:28.594007+00:00"
     }
   }
 }
