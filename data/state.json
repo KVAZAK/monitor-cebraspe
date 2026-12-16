@@ -328,7 +328,7 @@
           "date": "2026-12-07T10:00:00"
         }
       },
-      "last_success_utc": "2026-12-16T03:42:43.382377+00:00"
+      "last_success_utc": "2026-12-16T14:52:44.398224+00:00"
     },
     "PC_MA_26_INVESTIGADOR": {
       "seen": {
@@ -519,7 +519,7 @@
           "date": "2026-12-11T19:00:00"
         }
       },
-      "last_success_utc": "2026-12-16T03:42:44.593346+00:00"
+      "last_success_utc": "2026-12-16T14:52:45.060451+00:00"
     },
     "PM_MA_26": {
       "seen": {
@@ -866,7 +866,7 @@
           "date": "2026-12-01T10:00:00"
         }
       },
-      "last_success_utc": "2026-12-16T03:42:46.914156+00:00"
+      "last_success_utc": "2026-12-16T14:52:45.837362+00:00"
     },
     "SEAP_MA_26_INSPETOR_MONITOR": {
       "seen": {
@@ -1025,9 +1025,33 @@
           "title": "PADRÃO PRELIMINAR DE RESPOSTA – PROVA DISCURSIVA – CARGO 2",
           "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/C8BE19ED62BAF437DB5DFD8CBDF099468E9BB21A0E563E4098F30EDF5E1D35E0.pdf",
           "date": "2026-12-15T19:00:00"
+        },
+        "91af456902b74a9eda24350dfef43e53513d27ab11b40370c7e25da2ab0e8189": {
+          "section": "aplicativos",
+          "title": "Link para interposição de recursos contra o padrão preliminar de respostas das provas discursivas",
+          "url": "https://security.cebraspe.org.br/SEAP_MA_26_INSPETOR_MONITOR/Recursos/PadraoResposta/Discursiva/Recurso_921B17CB-46AF-4610-AA96",
+          "date": "2026-12-16T10:00:00"
+        },
+        "52f960fcaee09c8b3df6454feff85597662398bfc4c20a0800485df22017aadf": {
+          "section": "aplicativos",
+          "title": "Manifestações a favor dos gabaritos oficiais preliminares das provas objetivas",
+          "url": "https://security.cebraspe.org.br/SEAP_MA_26_INSPETOR_MONITOR/Recursos/Objetiva/RecursoManutencaoGabarito_9C1D14A2-D31D-4E14-B120",
+          "date": "2026-12-16T10:00:00"
+        },
+        "43e0b811f6be4e70db4538764669266dd19db6f19d2a9439269dc3cc5114023c": {
+          "section": "aplicativos",
+          "title": "Recursos contra os gabaritos oficiais preliminares das provas objetivas",
+          "url": "https://security.cebraspe.org.br/SEAP_MA_26_INSPETOR_MONITOR/Recursos/Objetiva/Recurso_ECF5973B-67B6-42AA-81E6",
+          "date": "2026-12-16T10:00:00"
+        },
+        "00edb96df4d7c1f871a213734f6e0e8ee48a4aab291f670fd525c88ab562b09f": {
+          "section": "aplicativos",
+          "title": "Consulta individual aos gabaritos oficiais preliminares das provas objetivas e ao caderno de provas",
+          "url": "https://security.cebraspe.org.br/SEAP_MA_26_INSPETOR_MONITOR/Recursos/Objetiva/GabaritoPreliminar_95A3F657-B9F1-44FA-8FCB",
+          "date": "2026-12-15T10:00:00"
         }
       },
-      "last_success_utc": "2026-12-16T03:42:53.647484+00:00"
+      "last_success_utc": "2026-12-16T14:52:55.295613+00:00"
     }
   }
 }
