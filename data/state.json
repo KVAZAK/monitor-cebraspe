@@ -328,7 +328,7 @@
           "date": "2026-12-07T10:00:00"
         }
       },
-      "last_success_utc": "2026-12-18T21:08:12.796820+00:00"
+      "last_success_utc": "2026-12-19T00:27:32.477698+00:00"
     },
     "PC_MA_26_INVESTIGADOR": {
       "seen": {
@@ -519,7 +519,7 @@
           "date": "2026-12-11T19:00:00"
         }
       },
-      "last_success_utc": "2026-12-18T21:08:16.704484+00:00"
+      "last_success_utc": "2026-12-19T00:27:33.678612+00:00"
     },
     "PM_MA_26": {
       "seen": {
@@ -866,7 +866,7 @@
           "date": "2026-12-01T10:00:00"
         }
       },
-      "last_success_utc": "2026-12-18T21:08:20.213459+00:00"
+      "last_success_utc": "2026-12-19T00:27:35.041093+00:00"
     },
     "SEAP_MA_26_INSPETOR_MONITOR": {
       "seen": {
@@ -1049,9 +1049,69 @@
           "title": "Consulta individual aos gabaritos oficiais preliminares das provas objetivas e ao caderno de provas",
           "url": "https://security.cebraspe.org.br/SEAP_MA_26_INSPETOR_MONITOR/Recursos/Objetiva/GabaritoPreliminar_95A3F657-B9F1-44FA-8FCB",
           "date": "2026-12-15T10:00:00"
+        },
+        "e09f2d63332f0a3dedd3d254e3d6f398759602238ea84e52665d435760ad6761": {
+          "section": "arquivosGabarito",
+          "title": "CAPA DAS PROVAS OBJETIVAS E DISCURSIVA – CARGO 1",
+          "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/C442A4791EAAC9147052B73DC2E44B1B825BB1A77239A3BF8261396D86E4274B.pdf",
+          "date": "2026-12-18T19:00:00"
+        },
+        "879bf5f0670069a980f9d6fbefd821419169524f73a6a3994ff7c85eeddf5a10": {
+          "section": "arquivosGabarito",
+          "title": "CAPA DAS PROVAS OBJETIVAS E DISCURSIVA – CARGO 2",
+          "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/E69EE9BC06EA9192599C58FA032B7EFD43FA13AC149C6563A35FFDB89063F67D.pdf",
+          "date": "2026-12-18T19:00:00"
+        },
+        "987c6f3782f6e6af916f726b16ae9537398001cf5a3d729ed3988d13dfc9060d": {
+          "section": "arquivosGabarito",
+          "title": "PROVA OBJETIVA – CONHECIMENTOS GERAIS PARA O CARGO 1",
+          "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/DA4EE1346A88C556A317A1E982D5732D30DFDB83CFA9FA6D4BC1B9801CAEA1EC.pdf",
+          "date": "2026-12-18T19:00:00"
+        },
+        "d88d09a9feac4a15a2a97ed8b9670c3b09c5cb58e64a09455c47b6e6ffa370b1": {
+          "section": "arquivosGabarito",
+          "title": "PROVA OBJETIVA – CONHECIMENTOS GERAIS PARA O CARGO 2",
+          "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/CCF8559563884A037B3FCC98A571E29B802ADC724134F9076BA04BE563E8C9D9.pdf",
+          "date": "2026-12-18T19:00:00"
+        },
+        "2e60c43c505bac0c92281e959f6c25456475d04998606c7a773fbafc201aaa4e": {
+          "section": "arquivosGabarito",
+          "title": "PROVA OBJETIVA – CONHECIMENTOS ESPECÍFICOS - CARGO 1",
+          "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/2FFE8617B6AB84CDFBBECD899707F6001313C0A6B4FBB07071E2A02CF7CFDA1C.pdf",
+          "date": "2026-12-18T19:00:00"
+        },
+        "522bb993355f25b90368133df96fcb2d794686a2557aa8688d3ed82dcb217064": {
+          "section": "arquivosGabarito",
+          "title": "PROVA OBJETIVA – CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+          "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/2941659B3E2A2B191EF658DFCBB5FA118652DABEB15BC01426270981A71D04CB.pdf",
+          "date": "2026-12-18T19:00:00"
+        },
+        "809ef1f348dbedb2b0ae41f548fd90b55f92dae81a7e6af6f3b0fe155f19a91d": {
+          "section": "arquivosGabarito",
+          "title": "GABARITO PRELIMINAR – CONHECIMENTOS GERAIS PARA O CARGO 1",
+          "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/25D27D8C6181D2071D93C611C91DB1AA30EC840D3AD714EA4F8C9FBE4096B038.pdf",
+          "date": "2026-12-18T19:00:00"
+        },
+        "787630d557224058e98a28a9bfbd1446e1c6a5af940f5eb26f34200ce95209e3": {
+          "section": "arquivosGabarito",
+          "title": "GABARITO PRELIMINAR – CONHECIMENTOS GERAIS PARA O CARGO 2",
+          "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/118B995B18410BB4455BA07408C0ECB90CA921E03F6CB1CFD7AA05B7D7C6516E.pdf",
+          "date": "2026-12-18T19:00:00"
+        },
+        "b1bed6f97218f36005ade2dcc9aaf8a9b901493a88465cb4e1c5fbd2c265dcbc": {
+          "section": "arquivosGabarito",
+          "title": "GABARITO PRELIMINAR – CONHECIMENTOS ESPECÍFICOS - CARGO 1",
+          "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/E3744DC115044A2E6A6EEF230372CF94138C2F12D7FB94CD0FE236322632060B.pdf",
+          "date": "2026-12-18T19:00:00"
+        },
+        "1dea15fa24658f50b65180165d1083cc98582b77f4f1dcd6fd083c7a96251be8": {
+          "section": "arquivosGabarito",
+          "title": "GABARITO PRELIMINAR – CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+          "url": "https://cdn.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR/arquivos/9F5234CD5B14661D8828D3080A297761D775CCA11E351B5A4CA634D7803593EE.pdf",
+          "date": "2026-12-18T19:00:00"
         }
       },
-      "last_success_utc": "2026-12-18T21:08:24.674953+00:00"
+      "last_success_utc": "2026-12-19T00:27:52.613532+00:00"
     }
   }
 }
