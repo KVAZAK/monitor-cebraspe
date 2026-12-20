@@ -269,7 +269,7 @@
         },
         "7d7b48c9d71461c61c46417b91ec3766c64f2d14a5b3494c26477c501b86be37": {
           "section": "aplicativos",
-          "title": "Upload das imagens dos exames médicos e avaliações médicas especializadas - Sub judice",
+          "title": "Upload das imagens dos exames médicos e avaliações médicas especializadas - sub judice",
           "url": "https://security.cebraspe.org.br/CBM_MA_26/Upload/ExameMedico_FCB90382-C50D-4CB9-8614",
           "date": "2026-12-09T10:00:00"
         },
@@ -328,7 +328,7 @@
           "date": "2026-12-07T10:00:00"
         }
       },
-      "last_success_utc": "2026-12-20T14:30:17.313053+00:00"
+      "last_success_utc": "2026-12-20T18:49:48.985005+00:00"
     },
     "PC_MA_26_INVESTIGADOR": {
       "seen": {
@@ -519,7 +519,7 @@
           "date": "2026-12-11T19:00:00"
         }
       },
-      "last_success_utc": "2026-12-20T14:30:18.750146+00:00"
+      "last_success_utc": "2026-12-20T18:49:49.767735+00:00"
     },
     "PM_MA_26": {
       "seen": {
@@ -866,7 +866,7 @@
           "date": "2026-12-01T10:00:00"
         }
       },
-      "last_success_utc": "2026-12-20T14:30:20.231746+00:00"
+      "last_success_utc": "2026-12-20T18:49:50.533504+00:00"
     },
     "SEAP_MA_26_INSPETOR_MONITOR": {
       "seen": {
@@ -1111,7 +1111,7 @@
           "date": "2026-12-18T19:00:00"
         }
       },
-      "last_success_utc": "2026-12-20T14:30:21.641312+00:00"
+      "last_success_utc": "2026-12-20T18:49:51.557505+00:00"
     }
   }
 }
