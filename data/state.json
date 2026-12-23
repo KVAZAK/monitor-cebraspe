@@ -328,7 +328,7 @@
           "date": "2026-12-07T10:00:00"
         }
       },
-      "last_success_utc": "2026-12-23T15:46:27.730040+00:00"
+      "last_success_utc": "2026-12-23T20:55:12.445342+00:00"
     },
     "PC_MA_26_INVESTIGADOR": {
       "seen": {
@@ -519,7 +519,7 @@
           "date": "2026-12-11T19:00:00"
         }
       },
-      "last_success_utc": "2026-12-23T15:46:28.974007+00:00"
+      "last_success_utc": "2026-12-23T20:55:13.591152+00:00"
     },
     "PM_MA_26": {
       "seen": {
@@ -876,9 +876,27 @@
           "title": "Comunicado – Edital de resultado provisório na avaliação de saúde, de resultado provisório na avaliação biopsicossocial dos candidatos que solicitaram concorrer às vagas reservadas às pessoas com deficiência e de resultado provisório no procedimento de heteroidentificação complementar à autodeclaração dos candidatos negros",
           "url": "https://cdn.cebraspe.org.br/concursos/PM_MA_26/arquivos/54156FC235176C2056C866931EDAAE6241C5F46DBD84E6E47AD873362CF96681.pdf",
           "date": "2026-12-22T19:00:00"
+        },
+        "b6267303c4f8ba3b33a3340857a0dbacfe313db5eb46468a637182a85b1a679f": {
+          "section": "arquivosEdital",
+          "title": "Edital nº 10 - Resultado provisório na avaliação de saúde, o resultado provisório na avaliação biopsicossocial e o resultado provisório no procedimento de heteroidentificação complementar à autodeclaração dos candidatos negros - em VLibras",
+          "url": "https://cdn.cebraspe.org.br/concursos/PM_MA_26/arquivos/AD19BEBDEC00839EB4991464724BD87FBDB2368DA74D502B3CCFC74BB1A58138.html",
+          "date": "2026-12-23T14:51:00"
+        },
+        "9ef1d4a37e65e147a73a6eb5077aa2505e1c0bf1174ae932e576198b9bdb8945": {
+          "section": "arquivosEdital",
+          "title": "Edital nº 10 - Resultado provisório na avaliação de saúde, o resultado provisório na avaliação biopsicossocial e o resultado provisório no procedimento de heteroidentificação complementar à autodeclaração dos candidatos negros",
+          "url": "https://cdn.cebraspe.org.br/concursos/PM_MA_26/arquivos/4DFD1B322E24350C19171D1B0E85AEACAB15062458CC4F07CB448DD6B1507D1F.pdf",
+          "date": "2026-12-23T14:50:00"
+        },
+        "b6b31a442ec39358abb68e9be82424acdaf457293f15393cebe46a11a046a3fb": {
+          "section": "aplicativos",
+          "title": "Parecer da junta médica",
+          "url": "https://security.cebraspe.org.br/PM_MA_26/Recursos/ExameMedico/ResultadoProvisorio_512C19EC-D2DC-4561/",
+          "date": "2026-12-23T10:00:00"
         }
       },
-      "last_success_utc": "2026-12-23T15:46:30.360765+00:00"
+      "last_success_utc": "2026-12-23T20:55:19.718146+00:00"
     },
     "SEAP_MA_26_INSPETOR_MONITOR": {
       "seen": {
@@ -1123,7 +1141,7 @@
           "date": "2026-12-18T19:00:00"
         }
       },
-      "last_success_utc": "2026-12-23T15:46:31.565639+00:00"
+      "last_success_utc": "2026-12-23T20:55:20.635907+00:00"
     }
   }
 }
