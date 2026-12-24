@@ -328,7 +328,7 @@
           "date": "2026-12-07T10:00:00"
         }
       },
-      "last_success_utc": "2026-12-24T07:52:43.715982+00:00"
+      "last_success_utc": "2026-12-24T15:41:05.422036+00:00"
     },
     "PC_MA_26_INVESTIGADOR": {
       "seen": {
@@ -519,7 +519,7 @@
           "date": "2026-12-11T19:00:00"
         }
       },
-      "last_success_utc": "2026-12-24T07:52:44.781516+00:00"
+      "last_success_utc": "2026-12-24T15:41:06.452544+00:00"
     },
     "PM_MA_26": {
       "seen": {
@@ -894,9 +894,21 @@
           "title": "Parecer da junta médica",
           "url": "https://security.cebraspe.org.br/PM_MA_26/Recursos/ExameMedico/ResultadoProvisorio_512C19EC-D2DC-4561/",
           "date": "2026-12-23T10:00:00"
+        },
+        "667f9a06092b755d058471af3983d5a80796836847edb885783585e9ff9e7f33": {
+          "section": "aplicativos",
+          "title": "Recursos contra o resultado provisório no procedimento de heteroidentificação complementar à autodeclaração dos candidatos negros",
+          "url": "https://security.cebraspe.org.br/PM_MA_26/Recursos/Cotas/Recurso_E2D70EFD-C60C-433D-893F",
+          "date": "2026-12-24T10:00:00"
+        },
+        "6c919ea991f1af3a09d4e5e060a7cfc4beefd925acf2b1caf538c9ed880904d1": {
+          "section": "aplicativos",
+          "title": "Recursos contra o resultado provisório na avaliação biopsicossocial",
+          "url": "https://security.cebraspe.org.br/PM_MA_26/Recursos/Biopsicossocial/Recurso21504FCF-E855-4C89-A8B9",
+          "date": "2026-12-24T10:00:00"
         }
       },
-      "last_success_utc": "2026-12-24T07:52:45.823760+00:00"
+      "last_success_utc": "2026-12-24T15:41:11.436860+00:00"
     },
     "SEAP_MA_26_INSPETOR_MONITOR": {
       "seen": {
@@ -1141,7 +1153,7 @@
           "date": "2026-12-18T19:00:00"
         }
       },
-      "last_success_utc": "2026-12-24T07:52:46.896170+00:00"
+      "last_success_utc": "2026-12-24T15:41:12.473321+00:00"
     }
   }
 }
